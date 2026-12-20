@@ -14,6 +14,23 @@ Based on the original artwork by Yuri Suzuki and inspired by Adafruits´ instruc
 * Wooden case based on IKEA drawers
 * ugly-style wiring
 
+HARDWARE connections:
+ 
+ *  Teensy 3.6
+ 
+MAX98357A
+ *  pin 23 - LRC
+ *  pin  9 - BCLK
+ *  pin 22 - DIN
+ *  GND    - GND 
+ *  Vin    - 5V  
+ 
+20 old school SPST (single pole, single throw) switches connected to GND and input pins of the Teensy 3.6 
+
+
+
+
+
 * Teensyduino-based firmware sketch
 * software based on the modified audio lib by Jonathan Oakley (https://forum.pjrc.com/index.php?threads/yet-another-file-player-and-recorder.70963/)
 
