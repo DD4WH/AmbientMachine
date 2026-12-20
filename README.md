@@ -1,6 +1,11 @@
 # AmbientMachine
 I love these old-school-style toggle switches. The Ambient Machine enables you to use 20 of those toggle switches to create a custom soundscape based on up to 10 simultaneously playing WAV files. Choose between low and high volume for each of the playing files to adjust the soundscape to your personal preference.
 
+1st row: WAV files #1 to #5 ON/OFF
+2nd row: Volume control LOW/HIGH for WAV files #1 to #5
+3rd row: WAV files #6 to #10 ON/OFF
+4th row: Volume control LOW/HIGH for WAV files #6 to #10
+
 Based on the original artwork by Yuri Suzuki and inspired by Adafruits´ instructable  
 
  *  https://learn.adafruit.com/ambient-machine/overview
