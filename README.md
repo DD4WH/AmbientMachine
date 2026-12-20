@@ -35,9 +35,10 @@ MAX98357A
  *  Vin    - 5V  
 
 The MAX98357A breakout board as sold by chinese vendors (and probably also the Adafruit module) distorts the audio! 
-Those commercially available modules have a ferrite and a capacitor to GND -> these cause heavy distortion
+Those commercially available modules have a ferrite and a capacitor to GND -> these cause heavy distortion and are not part of the standard wiring according to the MAX 98357A datasheet.
 
  **SOLUTION:** 
+* use the MAX 98357A as recommended in the datasheet:
 * replace ferrites with zero OHM resistors
 * elimimate the output caps
 * after this mod, the audio quality is perfect for my use case: directly connected loudspeaker with short wires
