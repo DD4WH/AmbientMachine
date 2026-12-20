@@ -14,7 +14,10 @@ Based on the original artwork by Yuri Suzuki and inspired by Adafruits´ instruc
 * Wooden case based on IKEA drawers
 * ugly-style wiring
 
+### Audio library internal connections to enable 20 WAV files to play simultaneously
+
 <img width="605" height="428" alt="AmbientMachine_Audio_lib_connections" src="https://github.com/user-attachments/assets/64c528e3-7a2b-41c1-afc0-13515962f7ff" />
+
 
 
 
