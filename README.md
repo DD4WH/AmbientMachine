@@ -77,4 +77,11 @@ I added a little foam, so the sound is more balanced.
 * Copy 10 WAV files (44.1 ksps sample rate, 16 bit WAV) to an SD card
 * Names of the WAV files have to be "01.WAV" "02.WAV" etc.
 * Compile using Teensyduino
- 
+
+
+## Acknowledgements
+
+ *  thanks Paul Stoffregen for the audio lib
+ *  thanks Jonathan Oakley for the modifications of the audio lib
+ *  thanks Yuri Suzuki for the idea of the Ambient Machine
+ *  thanks John Park, Adafruit, for the realization  
