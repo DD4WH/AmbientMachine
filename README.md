@@ -6,7 +6,7 @@ Based on the original artwork by Yuri Suzuki and inspired by Adafruits´ instruc
  *  https://learn.adafruit.com/ambient-machine/overview
  *  https://www.yurisuzuki.com/projects/the-ambient-machine
 
-# Technical details
+## Technical details
 
 * Teensy 3.6
 * MAX 98357 I2S 3W audio power amp -> modified breakout board (see below)
@@ -14,7 +14,11 @@ Based on the original artwork by Yuri Suzuki and inspired by Adafruits´ instruc
 * Wooden case based on IKEA drawers
 * ugly-style wiring
 
-HARDWARE connections:
+<img width="605" height="428" alt="AmbientMachine_Audio_lib_connections" src="https://github.com/user-attachments/assets/64c528e3-7a2b-41c1-afc0-13515962f7ff" />
+
+
+
+### HARDWARE connections:
  
  *  Teensy 3.6
  
@@ -35,7 +39,7 @@ MAX98357A
 * software based on the modified audio lib by Jonathan Oakley (https://forum.pjrc.com/index.php?threads/yet-another-file-player-and-recorder.70963/)
 
 
-How to set up the software:
+## How to set up the software:
 
 * Install Arduino IDE, then install Teensyduino
 * search for the Teensyduino Audio library in your Arduino setup
