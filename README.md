@@ -36,6 +36,7 @@ MAX98357A
 
 The MAX98357A breakout board as sold by chinese vendors (and probably also the Adafruit module) distorts the audio! 
 Those commercially available modules have a ferrite and a capacitor to GND -> these cause heavy distortion
+
  **SOLUTION:** 
 * replace ferrites with zero OHM resistors
 * elimimate the output caps
@@ -44,18 +45,19 @@ Those commercially available modules have a ferrite and a capacitor to GND -> th
 <img width="3024" height="4032" alt="MAX98357_modified" src="https://github.com/user-attachments/assets/90c97d39-a705-493a-9825-af45f41dd97b" />
 
  
-20 old school SPST (single pole, single throw) switches connected to GND and input pins of the Teensy 3.6 
+**20 old school SPST (single pole, single throw) switches connected to GND and input pins of the Teensy 3.6** 
 
 <img width="3024" height="4032" alt="AmbientMachine_toggle_switches_inside_box" src="https://github.com/user-attachments/assets/b52a5453-d840-45a5-8fdc-5ed7fbf23008" />
 
+
+The Teensy 3.6 connects via I2S to the modified MAX 98357 breakout board (isolated with tape, thus not visible here) and this drives the Visaton speaker.
+
 <img width="3024" height="4032" alt="AmbientMachine_Teensy_and_speaker" src="https://github.com/user-attachments/assets/b9436651-60c6-4c59-bd72-f22d0195d832" />
 
+
+I added a little foam, so the sound is more balanced.
+
 <img width="3024" height="4032" alt="AmbientMachine_Teensy_36" src="https://github.com/user-attachments/assets/7a7da829-8b01-4841-8811-71f9bc4c34d1" />
-
-
-
-* Teensyduino-based firmware sketch
-* software based on the modified audio lib by Jonathan Oakley (https://forum.pjrc.com/index.php?threads/yet-another-file-player-and-recorder.70963/)
 
 
 ## How to set up the software:
