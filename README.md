@@ -1,7 +1,29 @@
 # AmbientMachine
-Use the 20 old school style toggle switches to create a custom soundscape based on up to 10 simultaneously playing WAV files. Choose between low and high volume for each of the playing files to adjust the soundscape to your personal preference.
+I love these old-school-style toggle switches. The Ambient Machine enables you to use 20 of those toggle switches to create a custom soundscape based on up to 10 simultaneously playing WAV files. Choose between low and high volume for each of the playing files to adjust the soundscape to your personal preference.
 
 Based on the original artwork by Yuri Suzuki and inspired by Adafruits´ instructable  
 
  *  https://learn.adafruit.com/ambient-machine/overview
  *  https://www.yurisuzuki.com/projects/the-ambient-machine
+
+# Technical details
+
+* Teensy 3.6
+* MAX 98357 I2S 3W audio power amp -> modified breakout board (see below)
+* Visaton FRS 7 broadband speaker 8W 200-20000Hz
+* Wooden case based on IKEA drawers
+* ugly-style wiring
+
+* Teensyduino-based firmware sketch
+* software based on the modified audio lib by Jonathan Oakley (https://forum.pjrc.com/index.php?threads/yet-another-file-player-and-recorder.70963/)
+
+
+How to set up the software:
+
+* Install Arduino IDE, then install Teensyduino
+* search for the Teensyduino Audio library in your Arduino setup
+* replace the original Audio lib by the Audio lib by Jonathan Oakley (https://forum.pjrc.com/index.php?threads/yet-another-file-player-and-recorder.70963/)
+* Copy 10 WAV files (44.1 ksps sample rate, 16 bit WAV) to an SD card
+* Names of the WAV files have to be "01.WAV" "02.WAV" etc.
+* Compile using Teensyduino
+ 
