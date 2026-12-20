@@ -6,9 +6,9 @@ Based on the original artwork by Yuri Suzuki and inspired by Adafruits´ instruc
  *  https://learn.adafruit.com/ambient-machine/overview
  *  https://www.yurisuzuki.com/projects/the-ambient-machine
 
-<img width="4032" height="3024" alt="AmbientMachine_front" src="https://github.com/user-attachments/assets/6b64c438-9918-4738-b6e3-6260074d4d4b" />
+<img width="1008" height="756" alt="AmbientMachine_front" src="https://github.com/user-attachments/assets/6b64c438-9918-4738-b6e3-6260074d4d4b" />
 
-<img width="4032" height="3024" alt="Ambient_Machine_back" src="https://github.com/user-attachments/assets/1f6e42bb-48f3-4466-ad68-22ca3da8bbbc" />
+<img width="1008" height="756" alt="Ambient_Machine_back" src="https://github.com/user-attachments/assets/1f6e42bb-48f3-4466-ad68-22ca3da8bbbc" />
 
 ## Technical details
 
