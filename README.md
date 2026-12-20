@@ -6,11 +6,9 @@ Based on the original artwork by Yuri Suzuki and inspired by Adafruits´ instruc
  *  https://learn.adafruit.com/ambient-machine/overview
  *  https://www.yurisuzuki.com/projects/the-ambient-machine
 
-<img width="4032" height="3024" alt="Ambient_Machine_back" src="https://github.com/user-attachments/assets/1f6e42bb-48f3-4466-ad68-22ca3da8bbbc" />
 <img width="4032" height="3024" alt="AmbientMachine_front" src="https://github.com/user-attachments/assets/6b64c438-9918-4738-b6e3-6260074d4d4b" />
 
-
-
+<img width="4032" height="3024" alt="Ambient_Machine_back" src="https://github.com/user-attachments/assets/1f6e42bb-48f3-4466-ad68-22ca3da8bbbc" />
 
 ## Technical details
 
@@ -25,8 +23,6 @@ Based on the original artwork by Yuri Suzuki and inspired by Adafruits´ instruc
 <img width="605" height="428" alt="AmbientMachine_Audio_lib_connections" src="https://github.com/user-attachments/assets/64c528e3-7a2b-41c1-afc0-13515962f7ff" />
 
 
-
-
 ### HARDWARE connections:
  
  *  Teensy 3.6
@@ -37,6 +33,16 @@ MAX98357A
  *  pin 22 - DIN
  *  GND    - GND 
  *  Vin    - 5V  
+
+The MAX98357A breakout board as sold by chinese vendors (and probably also the Adafruit module) distorts the audio! 
+Those commercially available modules have a ferrite and a capacitor to GND -> these cause heavy distortion
+ **SOLUTION:** 
+* replace ferrites with zero OHM resistors
+* elimimate the output caps
+* after this mod, the audio quality is perfect for my use case: directly connected loudspeaker with short wires
+
+<img width="3024" height="4032" alt="MAX98357_modified" src="https://github.com/user-attachments/assets/90c97d39-a705-493a-9825-af45f41dd97b" />
+
  
 20 old school SPST (single pole, single throw) switches connected to GND and input pins of the Teensy 3.6 
 
