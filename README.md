@@ -6,6 +6,12 @@ Based on the original artwork by Yuri Suzuki and inspired by Adafruits´ instruc
  *  https://learn.adafruit.com/ambient-machine/overview
  *  https://www.yurisuzuki.com/projects/the-ambient-machine
 
+<img width="4032" height="3024" alt="Ambient_Machine_back" src="https://github.com/user-attachments/assets/1f6e42bb-48f3-4466-ad68-22ca3da8bbbc" />
+<img width="4032" height="3024" alt="AmbientMachine_front" src="https://github.com/user-attachments/assets/6b64c438-9918-4738-b6e3-6260074d4d4b" />
+
+
+
+
 ## Technical details
 
 * Teensy 3.6
@@ -34,7 +40,11 @@ MAX98357A
  
 20 old school SPST (single pole, single throw) switches connected to GND and input pins of the Teensy 3.6 
 
+<img width="3024" height="4032" alt="AmbientMachine_toggle_switches_inside_box" src="https://github.com/user-attachments/assets/b52a5453-d840-45a5-8fdc-5ed7fbf23008" />
 
+<img width="3024" height="4032" alt="AmbientMachine_Teensy_and_speaker" src="https://github.com/user-attachments/assets/b9436651-60c6-4c59-bd72-f22d0195d832" />
+
+<img width="3024" height="4032" alt="AmbientMachine_Teensy_36" src="https://github.com/user-attachments/assets/7a7da829-8b01-4841-8811-71f9bc4c34d1" />
 
 
 
